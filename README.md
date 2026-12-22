@@ -22,3 +22,5 @@ findings into documentation that teams can use.
 
 ## 🚀 Featured work
 - [HRIS to payroll sync spec](https://github.com/ekonak11/payroll-integration-spec-personal-project)
+- [Hypothetical support case study](https://github.com/ekonak11/hypothetical-rev-cycle-case-study)
+- [Incident triage agent workflow](https://github.com/ekonak11/incident-triage-agent-workflow)
