@@ -12,7 +12,7 @@ findings into documentation that teams can use.
 
 ## What I work with
 - **Data:** SQL Server, Databricks
-- **Integrations:** iPaaS API, data transformation configurations, REST API troubleshooting/testing
+- **Integrations:** iPaaS API, data mapping & transformation, REST API troubleshooting/testing
 - **Monitoring and cloud:** Datadog, Azure
 - **Process:** ServiceNow, Salesforce, Jira, Azure DevOps
 - **Domains:** HRIS/Payroll, Healthcare, Finance
