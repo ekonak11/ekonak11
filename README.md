@@ -6,5 +6,5 @@
 
 - 🔭 I’m currently working on AI agentic workflows
 - 🌱 I’m currently learning Claude Code
-- ⚡ Fun fact: I'm into miniature engines and things that humans' lives better
+- ⚡ Fun fact: I'm into miniature engines and things that make humans' lives better
 
