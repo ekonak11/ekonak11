@@ -21,4 +21,4 @@ findings into documentation that teams can use.
 - **Domains:** HRIS/Payroll, Healthcare, Finance
 
 ## 🚀 Featured work
-- [HRIS to payroll sync spec](https://github.com/ekonak11/payroll-integration-spec-personal_project)
+- [HRIS to payroll sync spec](https://github.com/ekonak11/payroll-integration-spec-personal-project)
