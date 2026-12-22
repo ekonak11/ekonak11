@@ -19,3 +19,6 @@ findings into documentation that teams can use.
 - **Monitoring and cloud:** Datadog, Azure
 - **Process:** ServiceNow, Salesforce, Jira, Azure DevOps
 - **Domains:** HRIS/Payroll, Healthcare, Finance
+
+## 🚀 Featured work
+- [HRIS to payroll sync spec](https://github.com/ekonak11/payroll-integration-spec-personal_project)
